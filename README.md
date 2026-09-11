@@ -50,7 +50,3 @@ MySQL	Veritabanı
 HTML5	Sayfa yapısı
 
 CSS3	Tasarım ve stil
-
-XAMPP	Yerel geliştirme ortamı
-
-phpMyAdmin	Veritabanı yönetimi
