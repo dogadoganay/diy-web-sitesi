@@ -57,3 +57,4 @@ CSS3	Tasarım ve stil
 
 - **Doğa Doğanay:** Arayüz – sayfaların HTML iskeleti, paneller ve CSS'in büyük kısmı
 - **Dilara Altun:** PHP backend, veritabanı bağlantısı (XAMPP / MySQL)
+- **Esma Derya Uğuz:** CSS desteği
