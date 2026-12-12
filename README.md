@@ -50,3 +50,10 @@ MySQL	Veritabanı
 HTML5	Sayfa yapısı
 
 CSS3	Tasarım ve stil
+
+## Ekip ve görev dağılımı
+
+3 kişilik ekip projesi (Haziran 2025).
+
+- **Doğa Doğanay:** Arayüz – sayfaların HTML iskeleti, paneller ve CSS'in büyük kısmı
+- **Dilara Altun:** PHP backend, veritabanı bağlantısı (XAMPP / MySQL)
